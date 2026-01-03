@@ -1,1 +1,7 @@
 ^\s*\/\/.*$
+
+python:
+#.*$
+
+AutoHotkey:
+^\s*;.*$\n?
